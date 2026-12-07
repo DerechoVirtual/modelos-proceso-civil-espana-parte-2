@@ -1,0 +1,28 @@
+{
+  "name": "modelos-proceso-civil-espana-parte-2",
+  "owner": {
+    "name": "Derecho Virtual",
+    "url": "https://jurisprudenciator.lexiaipro.org"
+  },
+  "metadata": {
+    "description": "Escritos procesales civiles: 37 formularios revisados el 17-11-2026, cada uno convertido en una skill que lo rellena paso a paso (demanda, contestación, prueba, vista, recusación, encabezamientos). Parte 2 de 8: recursos e impugnaciones (parte), contestaciones, oposiciones y alegaciones (parte). Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "modelos-proceso-civil-espana-parte-2",
+      "source": "./",
+      "description": "Escritos procesales civiles: 37 formularios revisados el 17-11-2026, cada uno convertido en una skill que lo rellena paso a paso (demanda, contestación, prueba, vista, recusación, encabezamientos). Parte 2 de 8: recursos e impugnaciones (parte), contestaciones, oposiciones y alegaciones (parte). Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+      "version": "1.0.0",
+      "category": "legal",
+      "keywords": [
+        "jurisprudenciator",
+        "legal",
+        "españa",
+        "formularios",
+        "modelos",
+        "escritos-procesales-civiles"
+      ]
+    }
+  ]
+}
